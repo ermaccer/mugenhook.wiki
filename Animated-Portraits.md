@@ -19,7 +19,9 @@ In order to create a cell animation entry, we need following elements:
 * Sprite Group for Player 2
 * Maximum frames amount
 * Frametime
+
 Optional:
+
 * Select Animation Sprite Group for Player 1
 * Select Animation Sprite Group for Player 2
 * Select Animation maximum frames amount
