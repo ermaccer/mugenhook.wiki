@@ -40,3 +40,4 @@ Multiple character choices can be done by adding new lines, eg:
 Extra information:
 * All sounds are restricted to one choice only, that's why you'll hear your custom sound once and then default one in Turns game mode or Training option. This is done because M.U.G.E.N won't load extra sounds.
 * Random cells are restricted to default sound because they randomize info too fast to be of any use (random sounds would play on random cells). 
+* If a cell is missing entry in .dat, it will use first available line.
