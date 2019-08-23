@@ -1,1 +1,6 @@
-Welcome to the mugenhook wiki!
+Mugenhook is a plugin aimed to expand M.U.G.E.N engine features.
+Currently, it mostly enhances select screen features.
+
+[[1. Installation|Installation]]
+
+[[2. Configuration|Configuration]]
