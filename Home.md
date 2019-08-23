@@ -6,3 +6,5 @@ Currently, it mostly enhances select screen features.
 [[2. Configuration|Configuration]]
 
 [[3. How to: Cursor Sounds|Cursor-Sounds]]
+
+[[4. How to: Animated Portraits|Animated-Portraits]]
