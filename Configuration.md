@@ -22,8 +22,12 @@ Allows to change otherwise inaccessible text entries. Edit text entries in the [
 ## bRandomStageConfirmSounds
 Randomizes stage confirm sounds, that's it. Needs to be configured with iRandomStageGroup and iRandomStageRandomMax.
 
+## bDisableNumerationInStageSelect
+Allows to not use numeration in stage select text, with this option enabled you can safely remove %i from the string.
+Without this toggle, engine will crash once you try to do that!
+
 ## bGameModeTagShow
-Shows ununused and unfinished Tag mode in Game Mode selection.
+Shows unused and unfinished Tag mode in Game Mode selection.
 
 ## bGameModeSingle/Simul/TurnsHide
 Hides X mode in Game Mode selection.
@@ -40,6 +44,7 @@ Displays Windows Console which is used for mugenhook logging.
 ## bDev_DisplayPos 
 Requires bDevMode. Displays current cursor position.
 
-
+## bDev_RedirectMugenMessages
+Displays MUGEN log messages in console window.
 
 
