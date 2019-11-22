@@ -8,3 +8,6 @@ Currently, it mostly enhances select screen features.
 [[3. How to: Cursor Sounds|Cursor-Sounds]]
 
 [[4. How to: Animated Portraits|Animated-Portraits]]
+
+
+[[5. How to: Sliding Portraits|Sliding-Portraits]]
