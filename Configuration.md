@@ -47,4 +47,10 @@ Requires bDevMode. Displays current cursor position.
 ## bDev_RedirectMugenMessages
 Displays MUGEN log messages in console window.
 
+## bEnableSlidePortraits
+Allows to use sliding animation for portraits on x axis only at this moment, more axis options will come. Check chapter in 5 wiki on how to configure this.
+
+## bEnableLogToFile 
+Saves all MugenHook log messages to a text file (mugenhook_log.txt), useful if you want to take your time to read what crashed.
+
 
