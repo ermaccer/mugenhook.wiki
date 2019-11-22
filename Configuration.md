@@ -53,4 +53,7 @@ Allows to use sliding animation for portraits on x axis only at this moment, mor
 ## bEnableLogToFile 
 Saves all MugenHook log messages to a text file (mugenhook_log.txt), useful if you want to take your time to read what crashed.
 
+## bEnableAnimationScale
+Allows to use two extra values for x and y scale for animated portraits.
+
 
