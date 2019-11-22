@@ -18,9 +18,15 @@ In order to create a cell animation entry, we need following elements:
 * Alternate Select Animation
 * .AIR file name/directory
 
+As of 0.4.3, two new values can be used
+* Scale X
+* Scale Y
+
+These require bEnableAnimationScale to have any effect in-game.
+
 Find an empty line, and enter these values in order. For example, our first Kung Fu Man entry would look like this:
 
-`0 0 0 0 180 180 chars\kfm\kfm.air`
+`0 0 0 0 180 180 chars\kfm\kfm.air 1.0 1.0`
 
 Launch the game and you should see that no animation plays, why? (also make sure that you actually placed the face pX offset at visible place in system.def) You need to tell mugen which sprite group and index it needs to load on select screen, a file inside ***cfg** folder - ***frameLoader.dat*** controls it.
 
