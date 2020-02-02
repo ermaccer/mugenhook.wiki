@@ -14,3 +14,5 @@ Currently, it mostly enhances select screen features.
 [[6. How to: Sliding Portraits|Sliding-Portraits]]
 
 [[7. How to: Magic Boxes|Magic-Boxes]]
+
+[[8. How to: Variations|Variations]]
