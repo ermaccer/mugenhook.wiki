@@ -5,9 +5,12 @@ Currently, it mostly enhances select screen features.
 
 [[2. Configuration|Configuration]]
 
-[[3. How to: Cursor Sounds|Cursor-Sounds]]
+[[3. Getting Character IDs|Get-Character-IDs]]
 
-[[4. How to: Animated Portraits|Animated-Portraits]]
+[[4. How to: Cursor Sounds|Cursor-Sounds]]
 
+[[5. How to: Animated Portraits|Animated-Portraits]]
 
-[[5. How to: Sliding Portraits|Sliding-Portraits]]
+[[6. How to: Sliding Portraits|Sliding-Portraits]]
+
+[[7. How to: Magic Boxes|Magic-Boxes]]
