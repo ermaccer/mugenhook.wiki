@@ -29,5 +29,6 @@ All requried characters for variations will be hidden on select screen, you don'
 
 Bugs
  - Player 1/2 can sometimes control each other variation, not really game breaking.
+ - Multi char selection will display names of last variation, no idea if can be fixed now
  - Animated stances are not compatible with variation characters due to one air file from main character beign loaded.
 
