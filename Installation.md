@@ -20,6 +20,10 @@ Linux users using WINE, please configure library overwrite for ddraw.dll.
 
 # Troubleshooting
 
+## Protected games
+
+MugenHook will most likely refuse to run with any project that has been protected using Molebox (for example), no solution.
+
 ## Error 998
 
 This might be a rather common error across many users, there is no 100% working fix for this, but usually it narrows down to this:
