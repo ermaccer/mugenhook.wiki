@@ -33,6 +33,7 @@ Instead of Row and Column, you just specify Character ID.
 Example:
 
 `15 100 1 99 99`
+
 NOTE: Spaces are important, you cannot use , or anything else.
 Save the file and launch the game.
 
