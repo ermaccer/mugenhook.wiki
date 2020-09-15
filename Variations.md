@@ -2,7 +2,7 @@ Variations, or multiple chars in one box is a feature which allows you to specif
 
 ## Setting up
 
-To set them up, you will need 3 things.
+To set them up, you will need 4 things.
 
 - Row
 - Column
