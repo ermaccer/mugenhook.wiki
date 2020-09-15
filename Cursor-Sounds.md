@@ -26,6 +26,13 @@ Find an empty line, and enter these values in order. For example, our first Kung
 
 `0 0 100 1 99 99`
 
+# 0.5.4 update
+0.5.4 update adds a new way of doing cursor announcers, selecting mode 1 allows you to specify character IDs instead of cursor position.
+
+Instead of Row and Column, you just specify Character ID.
+Example:
+
+`15 100 1 99 99`
 NOTE: Spaces are important, you cannot use , or anything else.
 Save the file and launch the game.
 
