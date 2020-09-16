@@ -19,5 +19,14 @@ Default 0
 
 If current portrait position hits this value, it will stop. 
 
+# 0.5.4
+
+0.5.4 update adds new params:
+
+## portrait.slide.reset
+
+Can be set to 1 (enabled) or 0 (disabled), this parameter will reset sliding each cursor move.
+Sliding will work like in Injustice or Jojo's Bizarre Adventure (https://www.youtube.com/watch?v=gCH_UjRkIow&ab_channel=Aubue)
+
 
 If your character graphic displays wrong after some movement, adjust your box!
