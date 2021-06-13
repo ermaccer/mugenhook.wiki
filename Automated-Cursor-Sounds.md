@@ -1,5 +1,7 @@
 0.5.7 update added a new method of setting up announcers - automated.
 
+This method does not support variations yet!
+
 
 ## How to use this feature?
 
