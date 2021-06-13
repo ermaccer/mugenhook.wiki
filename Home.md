@@ -20,3 +20,5 @@ Currently, it mostly enhances select screen features.
 [[9. How to: Animated Icons|Animated-Icons]]
 
 [[10. How to: Stage Announcer|Stage-Announcer]]
+
+[[11. How to: Automated Cursor Sounds|Automated-Cursor-Sounds]]
