@@ -50,6 +50,6 @@ Bugs
 
 
 ## Sound
-0.5.7 adds an option to specify sound to play on variation change, set **iVariationChangeGroup** and **iVariationChangeIndex ** in the .ini file
+0.5.7 adds an option to specify sound to play on variation change, set **iVariationChangeGroup** and **iVariationChangeIndex** in the .ini file
 to desired system.snd sound group and index.
 
