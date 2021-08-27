@@ -1,5 +1,7 @@
 0.5.7 update added a new method of setting up announcers - automated.
 
+More than (or equal to) 100 characters might crash the game, this is not 100% confirmed.
+ 
 
 ## How to use this feature?
 
