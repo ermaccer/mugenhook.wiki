@@ -14,8 +14,11 @@ Example line:
 `0 0 3 12 13 14`
 
 0 - Row
+
 0 - Column
+
 3 - How many variations on this cell
+
 12 13 14 - 3 Variations according to 3rd value
 
 First variation **MUST** be the original character, else the character will get lost.
