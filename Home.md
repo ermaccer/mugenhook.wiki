@@ -22,3 +22,5 @@ Currently, it mostly enhances select screen features.
 [[10. How to: Stage Announcer|Stage-Announcer]]
 
 [[11. How to: Automated Cursor Sounds|Automated-Cursor-Sounds]]
+
+[[12. How to: Select Screen Join In|Select-Screen-Join-In]]
