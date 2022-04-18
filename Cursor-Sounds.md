@@ -34,6 +34,8 @@ Example:
 
 `15 100 1 99 99`
 
+# Operation mode 1 is required to make random select work!
+
 NOTE: Spaces are important, you cannot use , or anything else.
 Save the file and launch the game.
 
