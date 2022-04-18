@@ -30,12 +30,14 @@ Find an empty line, and enter these values in order. For example, our first Kung
 
 
 # 0.6.4 update
-0.6.4 update adds a new way of doing animated portraits selecting mode 1 allows you to specify character IDs instead of cursor position.
+0.6.4 update adds a new way of doing animated portraits, selecting mode 1 allows you to specify character IDs instead of cursor position.
 
 Instead of Row and Column, you just specify Character ID.
 Example:
 
 `0 0 0 180 180 chars\kfm\kfm.air 1.0 1.0`
+
+# Operation mode 1 is required to make random select work!
 
 Launch the game and you should see that no animation plays, why? (also make sure that you actually placed the face pX offset at visible place in system.def) You need to tell mugen which sprite group and index it needs to load on select screen, a file inside ***cfg** folder - ***frameLoader.dat*** controls it.
 
