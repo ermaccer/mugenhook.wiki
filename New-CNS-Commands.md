@@ -6,7 +6,7 @@ direct numbers are supported.
 
 
 ## SetBGM
-Changes current music track.
+Changes current music track. Any looping info is **ignored**.
 
 **Params:**
 
