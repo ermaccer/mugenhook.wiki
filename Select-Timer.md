@@ -77,3 +77,8 @@ subtracted each second.
 Defines number padding. A value of 1 will make 1-9 look like 01, 02, 03... A value of 2 will make 10-99 look like 011, 012, 013...
 
 Only 0, 1, 2 are accepted. Setting to -1 will disable timer (if text is also empty).
+
+
+
+## Limitations
+- Auto selection won't be performed on an empty cell - disable empty cells in your system.def to make full use of this feature.
