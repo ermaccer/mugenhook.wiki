@@ -54,12 +54,22 @@ Text data, defines what will display. \n means a line break.
 Font file to use. Seperate from system fonts.
 
 ## pushstart.flash 
+| Value | Effect |  
+|     ---      |     ---      | 
+| 0 | Text stays on|
+| 1| Text blinks| 
+| 2| Text switches between color (primary) and color2 (alternate)| 
 
-1 or 0. Makes the text blink.
+## pushstart.flash.rate
+Defines the rate of flashing, use numbers that are power of 2 (2,4,8,16,32) or 1.
 
 ## pushstart.color.r/g/b
 
 0 to 255. Defines text color in RGB values.
+
+## pushstart.color2.r/g/b
+
+0 to 255. Defines alternate text color in RGB values.
 
 ## pushstart.scale.x/y
 
