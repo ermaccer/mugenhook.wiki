@@ -24,3 +24,5 @@ Currently, it mostly enhances select screen features.
 [[11. How to: Automated Cursor Sounds|Automated-Cursor-Sounds]]
 
 [[12. How to: Select Screen Join In|Select-Screen-Join-In]]
+
+[[13. How to: Select Timer|Select-Timer]]
