@@ -22,6 +22,20 @@ trigger1 = time = 1
 value = "sound\\MK3\\mk3_the_bank.ogg"
 ```
 
+### Restoring original BGM
+
+Use `restore` as the value.
+
+**Example:**
+
+```ini
+[State 0, SetBGM]
+type = SetBGM
+trigger1 = time = 1
+value = "restore"
+```
+
+
 ## SetRoundTime
 Sets current round time
 **Params:**
