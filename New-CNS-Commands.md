@@ -84,5 +84,5 @@ value (string) - Which stage to load, relative to .exe location
 [State 0, SetStage]
 type = SetStage
 trigger1 = time = 1
-value = "stages//Scislak_Busorez.def"
+value = "stages/Scislak_Busorez.def"
 ```
