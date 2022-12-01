@@ -70,3 +70,19 @@ trigger1 = animelem = 2
 value = 15
 subtract = 1
 ```
+
+## SetStage
+Changes current stage and reloads BGM.
+
+**Params:**
+
+value (string) - Which stage to load, relative to .exe location 
+
+**Example:**
+
+```ini
+[State 0, SetStage]
+type = SetStage
+trigger1 = time = 1
+value = "stages//Scislak_Busorez.def"
+```
