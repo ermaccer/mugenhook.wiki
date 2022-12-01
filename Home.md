@@ -26,3 +26,5 @@ Currently, it mostly enhances select screen features.
 [[12. How to: Select Screen Join In|Select-Screen-Join-In]]
 
 [[13. How to: Select Timer|Select-Timer]]
+
+[[14. New System.def Entries |New-System.def-Entries]]
