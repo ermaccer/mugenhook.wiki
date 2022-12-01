@@ -72,7 +72,7 @@ subtract = 1
 ```
 
 ## SetStage
-Changes current stage and reloads BGM.
+Changes current stage and reloads BGM. Camera is not reset, do it manually if required.
 
 **Params:**
 
